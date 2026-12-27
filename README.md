@@ -1,6 +1,23 @@
+<div align="center">
+
+<img src="docs/images/cover.webp" width="100%" alt="Mess Management cover with a sample of its code">
+
 # Mess Management
 
-Web dashboard for shared-mess management with admin, manager and member roles. Next.js, TanStack Query and Zustand.
+**Web dashboard for shared-mess management with admin, manager and member roles**
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/React%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="React Query">
+<img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion">
+
+<a href="https://github.com/imamhossenbu/mess-management-backend"><b>mess-management-backend</b></a>
+
+</div>
+
+---
 
 ## Features
 
